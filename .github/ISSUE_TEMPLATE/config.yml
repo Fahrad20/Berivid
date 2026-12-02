@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: "Telegram @fahrad_l"
+    url: https://t.me/fahrad_l
+    about: "The fastest way, and private / Быстрее всего и не публично"
+  - name: "LinkedIn"
+    url: https://www.linkedin.com/in/levonyanfahrad
+    about: "For companies and agencies / Для компаний и агентств"
+  - name: "A problem with berivid.com / Проблема с berivid.com"
+    url: https://berivid.com/contact
+    about: "A link that does not work, a bug on the site / Ссылка не работает, ошибка на сайте"

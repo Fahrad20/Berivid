@@ -1,0 +1,16 @@
+name: "Question / Вопрос"
+description: "Ask about Berivid, how it was built or the terms of a project / Вопрос о Berivid, о том, как он сделан, или об условиях работы"
+title: "Question / Вопрос: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Questions here are public. For a private one, write to Telegram [@fahrad_l](https://t.me/fahrad_l) or to [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com). A problem with the site itself goes to [berivid.com/contact](https://berivid.com/contact).
+
+        Вопросы здесь видны всем. Для личного вопроса напишите в Telegram [@fahrad_l](https://t.me/fahrad_l) или на [levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com). С проблемой на самом сайте — на [berivid.com/ru/contact](https://berivid.com/ru/contact).
+  - type: textarea
+    id: question
+    attributes:
+      label: "Your question / Ваш вопрос"
+    validations:
+      required: true
