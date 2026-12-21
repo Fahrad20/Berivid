@@ -1,199 +1,82 @@
-<h1 align="center">
-  <img src="assets/hero.ru.svg" width="100%" alt="Berivid: любое видео, любое качество, одна ссылка. Анимация: вставляется ссылка с YouTube, Berivid показывает все форматы от 4K до 720p, файл 1080p скачивается в один клик, затем на вкладке «Аудио» сохраняется MP3.">
-</h1>
-
-<h3 align="center">Бесплатный загрузчик видео с 25 платформ: вставили ссылку, выбрали качество, получили файл.</h3>
-
 <p align="center">
-  Без регистрации · без водяных знаков · на русском и английском · компьютер, iPhone и Android
+  <a href="https://berivid.com/ru"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.ru.svg#poster"><img src="assets/hero.ru.svg" width="100%" alt="Berivid — бесплатный загрузчик видео и аудио. Ссылка на ролик превращается в файл MP4."></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://berivid.com/ru"><img src="https://img.shields.io/badge/%D1%81%D0%B0%D0%B9%D1%82-berivid.com-6D5DF6?style=flat-square" alt="Сайт: berivid.com"></a>
-  <img src="https://img.shields.io/badge/%D0%BF%D0%BB%D0%B0%D1%82%D1%84%D0%BE%D1%80%D0%BC-25-3B8CFF?style=flat-square" alt="25 платформ">
-  <img src="https://img.shields.io/badge/Lighthouse_%D1%82%D0%B5%D0%BB%D0%B5%D1%84%D0%BE%D0%BD-99_%C2%B7_100_%C2%B7_100_%C2%B7_100-0CCE6B?style=flat-square" alt="Lighthouse на телефоне: 99, 100, 100, 100">
-  <img src="https://img.shields.io/badge/%D1%82%D0%B5%D1%81%D1%82%D1%8B-916_unit_%C2%B7_297_e2e-34D399?style=flat-square" alt="916 юнит-тестов и 297 сквозных тестов">
-  <img src="https://img.shields.io/badge/Next.js-16-111111?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js 16">
-  <img src="https://img.shields.io/badge/%D1%8F%D0%B7%D1%8B%D0%BA%D0%B8-RU_%C2%B7_EN-9C8CFF?style=flat-square" alt="Русский и английский">
-  <img src="https://img.shields.io/badge/%D0%BA%D0%BE%D0%B4-%D0%B7%D0%B0%D0%BA%D1%80%D1%8B%D1%82-FF6B6B?style=flat-square" alt="Исходный код закрыт">
+  <a href="https://berivid.com/ru"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-site.ru.svg#poster"><img src="assets/btn-site.ru.svg" height="42" alt="Открыть сайт Berivid"></picture></a>
+  <a href="README.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-lang.ru.svg#poster"><img src="assets/btn-lang.ru.svg" height="42" alt="English"></picture></a>
 </p>
 
 <p align="center">
-  <a href="#что-умеет">Что умеет</a> ·
-  <a href="#25-платформ">Платформы</a> ·
-  <a href="#на-любом-устройстве">Устройства</a> ·
-  <a href="#приватно-по-умолчанию">Приватность</a> ·
-  <a href="#как-устроено">Как устроено</a> ·
-  <a href="#в-цифрах">В цифрах</a> ·
-  <a href="#заказать-проект"><b>Заказать проект</b></a> ·
-  <a href="#контакты"><b>Контакты</b></a> ·
-  <a href="README.md">English</a>
+  <b>Бесплатно · Без водяных знаков</b>
 </p>
 
 <p align="center">
-  <a href="https://berivid.com/ru"><img src="assets/btn-site.ru.svg" height="48" alt="Открыть berivid.com"></a>
-  <a href="../../issues/new?template=order.yml"><img src="assets/btn-order.ru.svg" height="48" alt="Заказать проект: форма заявки"></a>
-  <a href="https://t.me/fahrad_l"><img src="assets/btn-telegram.ru.svg" height="48" alt="Telegram: @fahrad_l"></a>
-  <a href="mailto:levonyanfahrad@gmail.com?subject=Berivid"><img src="assets/btn-email.ru.svg" height="48" alt="Почта: levonyanfahrad@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/levonyanfahrad"><img src="assets/btn-linkedin.ru.svg" height="48" alt="LinkedIn: levonyanfahrad"></a>
-</p>
-
-> [!NOTE]
-> **Это витрина, исходный код закрыт.** Сам Berivid бесплатно работает на
-> [berivid.com](https://berivid.com/ru). Нужен такой же сервис? Смотрите
-> [Заказать проект](#заказать-проект).
-
-## Что умеет
-
-<p align="center">
-  <img src="assets/how.ru.svg" width="100%" alt="Три шага. Первый: скопируйте ссылку через меню «Поделиться». Второй: вставьте её в Berivid, и появятся название, обложка, длительность и все форматы. Третий: выберите качество, и файл скачается в одно касание.">
-</p>
-
-- **Вставьте ссылку или просто напишите слова.** Ссылки работают с 25
-  платформ. По словам Berivid ищет на YouTube, Rutube, SoundCloud и
-  Dailymotion прямо на странице.
-- **Все форматы, которые реально есть у платформы**, вплоть до 4K и 60 кадров
-  в секунду, если они там есть. Ничего не растягивается, и в списке нет
-  качества, которого нет у платформы.
-- **Видео, звук, обложка, субтитры.** Звук — в MP3 или M4A, обложка и
-  субтитры тоже скачиваются файлами.
-- **Чистые файлы.** Без водяных знаков, а файл называется как видео.
-- **История остаётся в браузере.** Последние загрузки собраны на странице
-  «История» и никуда с устройства не уходят.
-- **Инструкции и мини-инструменты.** По 10 пошаговых инструкций на каждом
-  языке, очистка ссылок от меток, калькулятор размера видео и ссылка на
-  момент в ролике YouTube.
-
-## 25 платформ
-
-<p align="center">
-  <img src="assets/platforms.ru.svg" width="100%" alt="Три ряда платформ движутся по кругу: YouTube, TikTok, Instagram, VK, Rutube, Дзен, X, Telegram, Facebook, Vimeo, Twitch, Pinterest, SoundCloud, Dailymotion, OK.ru, Bluesky, Kick, LinkedIn, TED, Mixcloud, Apple Podcasts, Loom, Streamable, Medal и 9GAG.">
-</p>
-
-| Видео | Соцсети | Аудио |
-|---|---|---|
-| YouTube, Rutube, Дзен, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal | TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG | SoundCloud, Mixcloud, Apple Podcasts |
-
-Berivid скачивает только публичное. Он не трогает закрытые аккаунты и
-приватные видео, платные курсы и подписки, фильмы и музыку под защитой DRM, а
-также трансляции, пока они идут в эфире. Если ссылка из этого списка, сайт так
-прямо и скажет, а не отдаст битый файл.
-
-## На любом устройстве
-
-<p align="center">
-  <img src="assets/devices.ru.svg" width="100%" alt="Три устройства по очереди: на ноутбуке видео 1080p скачивается в один клик; на iPhone файл уходит в «Фото» через меню «Поделиться»; на Android ссылку отправляют из приложения прямо в установленный Berivid, и файл скачивается.">
-</p>
-
-| | Как это работает |
-|---|---|
-| 💻 **Компьютер** | Один клик по качеству, и браузер сохраняет файл с названием видео. |
-| 📱 **iPhone** | Кнопка **«В Фото»** открывает меню «Поделиться» с готовым файлом: одно касание «Сохранить видео», и оно в «Фото». **«В Файлы»** сохраняет в «Файлы». |
-| 🤖 **Android** | Установите Berivid из браузера как приложение. После этого в меню «Поделиться» в YouTube, TikTok и любом другом приложении появится Berivid, и ссылка откроется уже разобранной. |
-
-## Приватно по умолчанию
-
-<p align="center">
-  <img src="assets/privacy.ru.svg" width="100%" alt="Видео и звук идут с платформы на сервер Berivid, склеиваются в один MP4 и уходят в ваш браузер; затем таймер удаляет копию на сервере. Четыре плитки: без регистрации, история остаётся в браузере, без следящих cookie, IP-адрес только в виде хеша на 24 часа.">
-</p>
-
-- **Без аккаунтов.** Не нужно регистрироваться и оставлять почту.
-- **Файлы не хранятся.** Файл либо идёт к вам потоком, либо лежит во
-  временном хранилище минуты: его удаляют через 3 минуты после скачивания и
-  самое позднее через 10 минут после готовности.
-- **Платформа видит наш сервер, а не вас.** Обложки в результатах поиска тоже
-  идут через сервер.
-- **История живёт в браузере**: до 100 записей в локальном хранилище, никуда
-  не отправляются, историю можно выключить.
-- **Без следящих cookie.** Статистика посещений работает без cookie и не видит
-  ни ссылок, ни названий, ни слов из поиска.
-- **IP-адрес — только хешем** с секретным ключом, в счётчиках от
-  злоупотреблений, которые живут не дольше 24 часов.
-
-Полный текст — в [политике конфиденциальности](https://berivid.com/ru/privacy).
-
-## Как устроено
-
-<p align="center">
-  <img src="assets/stack.ru.svg" width="100%" alt="Четыре блока, соединённые стрелками: сайт (Next.js 16, React 19, TypeScript, Tailwind CSS 4, MDX), воркер (Node.js, Fastify, Redis, zod, pino), медиаблок (yt-dlp, FFmpeg, Docker) и сетка из 25 платформ. Внизу по шагам зеленеет конвейер CI, от ESLint до деплоя.">
-</p>
-
-| Часть | На чём | Что делает |
-|---|---|---|
-| **Сайт** | Next.js 16, React 19, TypeScript (strict), Tailwind CSS 4, MDX | 114 страниц на русском и английском, ставится как приложение, принимает ссылки из меню «Поделиться» на Android |
-| **Воркер** | Node.js, Fastify, Redis, zod, pino | Разбирает ссылки и ищет по словам, ставит задачи в очередь, держит лимиты, регулярно проверяет каждую платформу |
-| **Медиа** | [yt-dlp](https://github.com/yt-dlp/yt-dlp), FFmpeg, Docker | Получает форматы, которые отдаёт платформа, склеивает видео и звук, отдаёт файл потоком |
-| **Выкатка** | GitHub Actions, Docker-образы | На каждое изменение: ESLint, типы, юнит-тесты, сборка с SEO-проверкой, сквозные тесты в трёх браузерах, Lighthouse; затем деплой и проверка снаружи |
-
-## В цифрах
-
-<p align="center">
-  <img src="assets/quality.ru.svg" width="100%" alt="Четыре шкалы Lighthouse в мобильном профиле: производительность 99, доступность 100, рекомендации 100, SEO 100; LCP 1,5 с, CLS 0. Счётчики: 916 юнит-тестов, 297 сквозных тестов, 114 страниц, 25 платформ.">
-</p>
-
-| Что | Значение | Как измерено |
-|---|---|---|
-| Lighthouse, телефон | производительность 99 · доступность 100 · рекомендации 100 · SEO 100 | Lighthouse 13.6 на berivid.com, медиана 3 прогонов, 2 декабря 2026 |
-| Lighthouse, компьютер | 100 · 100 · 100 · 100 | 2 прогона, тот же день |
-| Largest Contentful Paint | 1,5 с на телефоне, 0,6–0,7 с на компьютере | те же прогоны |
-| Cumulative Layout Shift | 0 | те же прогоны |
-| Юнит-тесты | 916, все зелёные, в 45 файлах | Vitest, 2 декабря 2026 |
-| Сквозные тесты | 297: 99 сценариев × Chromium, WebKit и iPhone | список тестов Playwright, 2 декабря 2026 |
-| Страницы | 114: 56 на русском, 58 на английском | sitemap.xml сайта, 2 декабря 2026 |
-| Платформы | 25 | список платформ на сайте |
-
-## Заказать проект
-
-Berivid показывает результат: быстрый сайт, бэкенд, который делает настоящую
-работу, тесты и выкатка, которой можно доверять. То же самое можно сделать для
-вас:
-
-| | Услуга | Что получаете |
-|:-:|---|---|
-| ⚡ | **Быстрый сайт** | Next.js, один или несколько языков, SEO с первой страницы, высокие оценки Lighthouse на телефоне |
-| ⚙️ | **Веб-сервис с бэкендом** | API и фоновые воркеры, очереди задач, лимиты, Docker, сервер и деплой |
-| 📱 | **Веб-приложение, которое ставится на устройство** | Один сайт, который устанавливается на iPhone, Android и компьютер, с поддержкой меню «Поделиться» на Android |
-| 🧪 | **Тесты и CI для вашего проекта** | Юнит- и сквозные тесты, проверки Lighthouse, деплой только после того, как всё зелёное |
-
-Цена зависит от объёма. Опишите идею, и вы получите оценку.
-
-### Как проходит работа
-
-1. **Вы описываете идею**: что должен делать сервис и для кого.
-2. **Исследование и план.** Сначала конкуренты, ограничения и риски, потом
-   план по этапам с проверкой для каждого.
-3. **Разработка.** Этап за этапом, с тестами, на превью, которое можно открыть.
-4. **Запуск.** Сервер, домен, аналитика и проверки, которые продолжают следить
-   за сервисом после релиза.
-
-## Контакты
-
-<p align="center">
-  <a href="https://t.me/fahrad_l"><img src="assets/cta.ru.svg" width="100%" alt="Нужен такой же сервис? Быстрые двуязычные веб-сервисы с бэкендом, тестами и CI — от идеи до работающего сервера. Написать в Telegram: @fahrad_l."></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/platforms.ru.svg#poster"><img src="assets/platforms.ru.svg" width="100%" alt="25 платформ, включая YouTube, TikTok, Instagram, VK, Rutube, Telegram и SoundCloud."></picture>
 </p>
 
 <p align="center">
-  <a href="../../issues/new?template=order.yml"><img src="assets/btn-order.ru.svg" height="48" alt="Заказать проект: форма заявки"></a>
-  <a href="https://t.me/fahrad_l"><img src="assets/btn-telegram.ru.svg" height="48" alt="Telegram: @fahrad_l"></a>
-  <a href="mailto:levonyanfahrad@gmail.com?subject=Berivid"><img src="assets/btn-email.ru.svg" height="48" alt="Почта: levonyanfahrad@gmail.com"></a>
-  <a href="https://www.linkedin.com/in/levonyanfahrad"><img src="assets/btn-linkedin.ru.svg" height="48" alt="LinkedIn: levonyanfahrad"></a>
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/how.ru.svg#poster"><img src="assets/how.ru.svg" width="100%" alt="Вставь ссылку или найди видео по названию, выбери качество и сохрани файл."></picture>
 </p>
 
-Быстрее всего — в Telegram [@fahrad_l](https://t.me/fahrad_l) или на почту
-[levonyanfahrad@gmail.com](mailto:levonyanfahrad@gmail.com?subject=Berivid).
-Отвечаю на русском и английском.
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/formats.ru.svg#poster"><img src="assets/formats.ru.svg" width="100%" alt="Из одного ролика можно скачать видео до 4K, звук в MP3 или M4A, обложку и субтитры. Доступные форматы зависят от источника."></picture>
+</p>
 
-[Форма заявки](../../issues/new?template=order.yml) на GitHub тоже работает,
-но заявки здесь видны всем: если идею не хочется показывать, пишите в Telegram
-или на почту. С проблемой на самом сайте — на
-[berivid.com/ru/contact](https://berivid.com/ru/contact).
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/devices.ru.svg#poster"><img src="assets/devices.ru.svg" width="100%" alt="На компьютере файл сохраняется через браузер. На iPhone выбери «В Фото» или «В Файлы». На Android поделись ссылкой с установленным Berivid."></picture>
+</p>
 
-## Доступ и права
+<p align="center">
+  <a href="https://berivid.com/ru/privacy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/privacy.ru.svg#poster"><img src="assets/privacy.ru.svg" width="100%" alt="Без регистрации и следящих cookie. История остаётся в браузере. Открыть политику конфиденциальности."></picture></a>
+</p>
 
-Berivid не распространяется из этого репозитория. Тексты и изображения здесь
-нельзя использовать без письменного разрешения, см. [LICENSE](LICENSE).
+<details>
+<summary><b>Все 25 платформ и ограничения</b></summary>
 
-Berivid не связан с YouTube, TikTok и другими упомянутыми платформами. Их
-названия и логотипы принадлежат владельцам и показаны только для того, чтобы
-было видно, какие ссылки работают. Соблюдать авторские права и правила каждой
-платформы — ответственность пользователя.
+- **Видео** — YouTube, Rutube, Дзен, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal.
+- **Соцсети** — TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG.
+- **Аудио** — SoundCloud, Mixcloud, Apple Podcasts.
+
+Поиск по названию работает на YouTube, Rutube, SoundCloud и Dailymotion. Качество зависит от оригинала. Закрытые, платные и защищённые DRM материалы, а также прямые эфиры недоступны.
+
+</details>
+
+<details>
+<summary><b>Технологии и тесты</b></summary>
+
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/media.ru.svg#poster"><img src="assets/media.ru.svg" width="100%" alt="FFmpeg объединяет отдельные дорожки видео и звука в один файл MP4."></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.ru.svg#poster"><img src="assets/stack.ru.svg" width="100%" alt="Сайт на Next.js и TypeScript, воркер на Node.js, Fastify и Redis, обработка медиа через yt-dlp и FFmpeg. Тесты и деплой через GitHub Actions."></picture>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quality.ru.svg#poster"><img src="assets/quality.ru.svg" width="100%" alt="2 декабря 2026 года. Lighthouse на телефоне — 99, 100, 100, 100. 916 юнит-тестов и 297 сквозных тестов."></picture>
+</p>
+
+</details>
+
+<p align="center">
+  <a href="https://t.me/fahrad_l"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cta.ru.svg#poster"><img src="assets/cta.ru.svg" width="100%" alt="Обсудим проект? Напиши в Telegram @fahrad_l."></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Fahrad20/Berivid/issues/new?template=order.yml"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-order.ru.svg#poster"><img src="assets/btn-order.ru.svg" height="42" alt="Оставить публичную заявку на GitHub"></picture></a>
+  <a href="https://t.me/fahrad_l"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-telegram.ru.svg#poster"><img src="assets/btn-telegram.ru.svg" height="42" alt="Telegram @fahrad_l"></picture></a>
+  <a href="mailto:levonyanfahrad@gmail.com?subject=Berivid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-email.ru.svg#poster"><img src="assets/btn-email.ru.svg" height="42" alt="Почта levonyanfahrad@gmail.com"></picture></a>
+  <a href="https://www.linkedin.com/in/levonyanfahrad"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-linkedin.ru.svg#poster"><img src="assets/btn-linkedin.ru.svg" height="42" alt="LinkedIn"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://berivid.com/ru/contact">Поддержка</a> · <a href="https://berivid.com/ru/privacy">Приватность</a> · <a href="LICENSE">Лицензия</a>
+</p>
+
+<details>
+<summary>Исходный код и права</summary>
+
+Исходный код Berivid закрыт. Тексты и изображения нельзя использовать без письменного разрешения. Berivid не связан с перечисленными платформами. Их названия и логотипы принадлежат владельцам. Скачивай только материалы, на которые у тебя есть права, и соблюдай правила платформ.
+
+</details>
