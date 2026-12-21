@@ -1,6 +1,7 @@
 name: "Order a project / Заказать проект"
 description: "A website, a web service with a backend, an installable web app, tests and CI / Сайт, веб-сервис с бэкендом, веб-приложение, тесты и CI"
 title: "Request / Заявка: "
+labels: ["project request"]
 body:
   - type: markdown
     attributes:

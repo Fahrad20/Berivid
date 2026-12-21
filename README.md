@@ -1,6 +1,6 @@
-<p align="center">
+<h1 align="center">
   <a href="https://berivid.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#poster"><img src="assets/hero.svg" width="100%" alt="Berivid is a free video and audio downloader. A video link turns into an MP4 file."></picture></a>
-</p>
+</h1>
 
 <p align="center">
   <a href="https://berivid.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-site.svg#poster"><img src="assets/btn-site.svg" height="42" alt="Open Berivid"></picture></a>

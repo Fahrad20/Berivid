@@ -1,6 +1,7 @@
 name: "Question / Вопрос"
 description: "Ask about Berivid, how it was built or the terms of a project / Вопрос о Berivid, о том, как он сделан, или об условиях работы"
 title: "Question / Вопрос: "
+labels: ["question"]
 body:
   - type: markdown
     attributes:
