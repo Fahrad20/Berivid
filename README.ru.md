@@ -29,7 +29,7 @@
   </picture>
 </p>
 
-<p align="center"><sub>Ролики на картинках придуманы для примера.</sub></p>
+<p align="center"><sub>Интерфейс на картинках настоящий, перерисован с сайта. Ролики придуманы для примера.</sub></p>
 
 ## Что ещё умеет Berivid
 
@@ -62,6 +62,8 @@
 
 Когда большой файл готов, Berivid может прислать уведомление. Сайт можно добавить на экран телефона: он откроется как приложение, а на Android примет ссылку из меню «Поделиться».
 
+В [инструкциях](https://berivid.com/ru/guides) по шагам показано, как сохранить видео на iPhone, на Android и на компьютере.
+
 ## Площадки
 
 <p align="center">
@@ -76,9 +78,9 @@
 <details>
 <summary><b>Все 25 площадок и ограничения</b></summary>
 
-- **Видео:** YouTube, Rutube, Дзен, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal
-- **Соцсети:** TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG
-- **Аудио:** SoundCloud, Mixcloud, Apple Podcasts
+- **Видео:** [YouTube](https://berivid.com/ru/youtube-downloader), [Rutube](https://berivid.com/ru/rutube-downloader), [Дзен](https://berivid.com/ru/dzen-video-downloader), [Vimeo](https://berivid.com/ru/vimeo-downloader), [Dailymotion](https://berivid.com/ru/dailymotion-downloader), [Twitch](https://berivid.com/ru/twitch-downloader), [Kick](https://berivid.com/ru/kick-clip-downloader), [TED](https://berivid.com/ru/ted-video-downloader), [Loom](https://berivid.com/ru/loom-video-downloader), [Streamable](https://berivid.com/ru/streamable-downloader), [Medal](https://berivid.com/ru/medal-clip-downloader)
+- **Соцсети:** [TikTok](https://berivid.com/ru/tiktok-downloader), [Instagram](https://berivid.com/ru/instagram-downloader), [VK](https://berivid.com/ru/vk-video-downloader), [Одноклассники](https://berivid.com/ru/ok-video-downloader), [X](https://berivid.com/ru/twitter-video-downloader), [Telegram](https://berivid.com/ru/telegram-video-downloader), [Facebook](https://berivid.com/ru/facebook-video-downloader), [Pinterest](https://berivid.com/ru/pinterest-video-downloader), [Bluesky](https://berivid.com/ru/bluesky-video-downloader), [LinkedIn](https://berivid.com/ru/linkedin-video-downloader), [9GAG](https://berivid.com/ru/9gag-video-downloader)
+- **Аудио:** [SoundCloud](https://berivid.com/ru/soundcloud-to-mp3), [Mixcloud](https://berivid.com/ru/mixcloud-to-mp3), [Apple Podcasts](https://berivid.com/ru/apple-podcasts-to-mp3)
 
 Качество зависит от оригинала. Один файл может длиться до 3 часов и весить до 2 ГБ. Закрытые, платные и защищённые DRM материалы, прямые эфиры и посты с фотографиями не поддерживаются.
 
@@ -97,9 +99,17 @@
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://berivid.com/ru/tools/link-cleaner">Очистка ссылок</a> ·
+  <a href="https://berivid.com/ru/tools/subtitle-shift">Сдвиг субтитров</a> ·
+  <a href="https://berivid.com/ru/tools/youtube-timestamp-link">Ссылка с таймкодом</a> ·
+  <a href="https://berivid.com/ru/tools/youtube-chapters">Таймкоды YouTube</a> ·
+  <a href="https://berivid.com/ru/tools/video-size-calculator">Калькулятор размера видео</a>
+</p>
+
 ## Приватность
 
-Регистрации и рекламных cookie нет. Все условия описаны в [политике конфиденциальности](https://berivid.com/ru/privacy).
+Регистрации и рекламных cookie нет. В [истории скачиваний](https://berivid.com/ru/history) есть поиск и фильтры, и она не покидает браузер. Все условия описаны в [политике конфиденциальности](https://berivid.com/ru/privacy).
 
 <p align="center">
   <picture>

@@ -29,7 +29,7 @@ Paste a link, and the list of formats with their sizes appears by itself. Choose
   </picture>
 </p>
 
-<p align="center"><sub>The clips in these pictures are made up.</sub></p>
+<p align="center"><sub>The interface in the pictures is the real one, redrawn from the site. The clips are made up.</sub></p>
 
 ## What else it can do
 
@@ -62,6 +62,8 @@ Paste a link, and the list of formats with their sizes appears by itself. Choose
 
 When a large file is ready, Berivid can send a notification. Add the site to your home screen and it opens like an app; on Android it also takes links from the Share menu.
 
+Step-by-step [guides](https://berivid.com/guides) show how to save a video on an iPhone, an Android phone or a computer.
+
 ## Platforms
 
 <p align="center">
@@ -76,9 +78,9 @@ When a large file is ready, Berivid can send a notification. Add the site to you
 <details>
 <summary><b>All 25 platforms and the limits</b></summary>
 
-- **Video:** YouTube, Rutube, Dzen, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal
-- **Social:** TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG
-- **Audio:** SoundCloud, Mixcloud, Apple Podcasts
+- **Video:** [YouTube](https://berivid.com/youtube-downloader), [Rutube](https://berivid.com/rutube-downloader), [Dzen](https://berivid.com/dzen-video-downloader), [Vimeo](https://berivid.com/vimeo-downloader), [Dailymotion](https://berivid.com/dailymotion-downloader), [Twitch](https://berivid.com/twitch-downloader), [Kick](https://berivid.com/kick-clip-downloader), [TED](https://berivid.com/ted-video-downloader), [Loom](https://berivid.com/loom-video-downloader), [Streamable](https://berivid.com/streamable-downloader), [Medal](https://berivid.com/medal-clip-downloader)
+- **Social:** [TikTok](https://berivid.com/tiktok-downloader), [Instagram](https://berivid.com/instagram-downloader), [VK](https://berivid.com/vk-video-downloader), [OK.ru](https://berivid.com/ok-video-downloader), [X](https://berivid.com/twitter-video-downloader), [Telegram](https://berivid.com/telegram-video-downloader), [Facebook](https://berivid.com/facebook-video-downloader), [Pinterest](https://berivid.com/pinterest-video-downloader), [Bluesky](https://berivid.com/bluesky-video-downloader), [LinkedIn](https://berivid.com/linkedin-video-downloader), [9GAG](https://berivid.com/9gag-video-downloader)
+- **Audio:** [SoundCloud](https://berivid.com/soundcloud-to-mp3), [Mixcloud](https://berivid.com/mixcloud-to-mp3), [Apple Podcasts](https://berivid.com/apple-podcasts-to-mp3)
 
 The quality depends on the original. One file can be up to 3 hours long and up to 2 GB. Private, paid and DRM-protected content, live streams and photo posts are not supported.
 
@@ -97,9 +99,17 @@ All five work in your browser. Nothing you type or open there is sent to the ser
   </picture>
 </p>
 
+<p align="center">
+  <a href="https://berivid.com/tools/link-cleaner">Link cleaner</a> ·
+  <a href="https://berivid.com/tools/subtitle-shift">Subtitle timing</a> ·
+  <a href="https://berivid.com/tools/youtube-timestamp-link">Timestamp link</a> ·
+  <a href="https://berivid.com/tools/youtube-chapters">YouTube chapters</a> ·
+  <a href="https://berivid.com/tools/video-size-calculator">Video size calculator</a>
+</p>
+
 ## Privacy
 
-There are no accounts and no advertising cookies. All the terms are in the [privacy policy](https://berivid.com/privacy).
+There are no accounts and no advertising cookies. The [download history](https://berivid.com/history) has search and filters, and it never leaves your browser. All the terms are in the [privacy policy](https://berivid.com/privacy).
 
 <p align="center">
   <picture>
