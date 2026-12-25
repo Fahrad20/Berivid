@@ -1,82 +1,166 @@
 <h1 align="center">
-  <a href="https://berivid.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero.svg#poster"><img src="assets/hero.svg" width="100%" alt="Berivid is a free video and audio downloader. A video link turns into an MP4 file."></picture></a>
+  <a href="https://berivid.com">
+    <picture>
+      <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/hero-mobile.svg">
+      <source media="(max-width: 767px)" srcset="assets/hero-mobile.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/hero.svg">
+      <img src="assets/hero.svg" width="100%" alt="Berivid, an online video downloader. MP4 up to 4K, MP3, covers and subtitles from 25 platforms.">
+    </picture>
+  </a>
 </h1>
 
 <p align="center">
-  <a href="https://berivid.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-site.svg#poster"><img src="assets/btn-site.svg" height="42" alt="Open Berivid"></picture></a>
-  <a href="README.ru.md"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-lang.svg#poster"><img src="assets/btn-lang.svg" height="42" alt="Русский"></picture></a>
+  <a href="https://berivid.com"><img src="assets/btn-site.svg" height="40" alt="Open berivid.com"></a>
+  <a href="README.ru.md"><img src="assets/btn-lang.svg" height="40" alt="Русская версия"></a>
+</p>
+
+<p align="center">Free to use. No account, nothing to install, and Berivid adds no watermark.</p>
+
+## From a link to a file
+
+Paste a link, and the list of formats with their sizes appears by itself. Choose one, and your browser saves the file.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/demo-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/demo-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/demo.svg">
+    <img src="assets/demo.svg" width="100%" alt="The Berivid page. A YouTube link is pasted, formats from 4K down appear with their sizes, and the 1080p file is prepared and downloaded.">
+  </picture>
+</p>
+
+<p align="center"><sub>The clips in these pictures are made up.</sub></p>
+
+## What else it can do
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/links-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/links-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/links.svg">
+    <img src="assets/links.svg" width="100%" alt="Several links at once: up to five in one go, each gets its own card with formats. Search by title on YouTube, SoundCloud, Dailymotion and Rutube.">
+  </picture>
 </p>
 
 <p align="center">
-  <b>Free to use · No watermarks</b>
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/files-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/files-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/files.svg">
+    <img src="assets/files.svg" width="100%" alt="Not only video: MP3 up to 320 kbps, the cover in full size, subtitles as SRT or text. In a transcript you can find a phrase, see when it was said and copy a link to that moment.">
+  </picture>
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/platforms.svg#poster"><img src="assets/platforms.svg" width="100%" alt="25 platforms including YouTube, TikTok, Instagram, VK, Rutube, Telegram and SoundCloud."></picture>
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/send-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/send-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/send.svg">
+    <img src="assets/send.svg" width="100%" alt="A size limit: type 100 MB, and the best quality under it lights up. From computer to phone: scan a QR code, the same result opens there, and the video is saved to Photos.">
+  </picture>
 </p>
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/how.svg#poster"><img src="assets/how.svg" width="100%" alt="Paste a link or search by title, choose a quality and save the file."></picture>
-</p>
+When a large file is ready, Berivid can send a notification. Add the site to your home screen and it opens like an app; on Android it also takes links from the Share menu.
+
+## Platforms
 
 <p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/formats.svg#poster"><img src="assets/formats.svg" width="100%" alt="Save video up to 4K, MP3 or M4A audio, cover art and subtitles from one clip. Available formats depend on the source."></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/devices.svg#poster"><img src="assets/devices.svg" width="100%" alt="Download in a desktop browser, save to Photos or Files on iPhone, or share a link with the installed Berivid app on Android."></picture>
-</p>
-
-<p align="center">
-  <a href="https://berivid.com/privacy"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/privacy.svg#poster"><img src="assets/privacy.svg" width="100%" alt="No account or tracking cookies. Your history stays in the browser. Read the privacy policy."></picture></a>
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/platforms-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/platforms-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/platforms.svg">
+    <img src="assets/platforms.svg" width="100%" alt="25 platforms, one field. The site sees where a link is from and lists what it can save.">
+  </picture>
 </p>
 
 <details>
-<summary><b>All 25 platforms and limits</b></summary>
+<summary><b>All 25 platforms and the limits</b></summary>
 
-- **Video** — YouTube, Rutube, Dzen, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal.
-- **Social** — TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG.
-- **Audio** — SoundCloud, Mixcloud, Apple Podcasts.
+- **Video:** YouTube, Rutube, Dzen, Vimeo, Dailymotion, Twitch, Kick, TED, Loom, Streamable, Medal
+- **Social:** TikTok, Instagram, VK, OK.ru, X, Telegram, Facebook, Pinterest, Bluesky, LinkedIn, 9GAG
+- **Audio:** SoundCloud, Mixcloud, Apple Podcasts
 
-Search by title on YouTube, Rutube, SoundCloud and Dailymotion. Quality depends on the original. Private, paid and DRM-protected content and live streams are unavailable.
+The quality depends on the original. One file can be up to 3 hours long and up to 2 GB. Private, paid and DRM-protected content, live streams and photo posts are not supported.
 
 </details>
+
+## Small tools
+
+All five work in your browser. Nothing you type or open there is sent to the server.
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/tools-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/tools-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/tools.svg">
+    <img src="assets/tools.svg" width="100%" alt="Five tools: a link without tracking tags, subtitles moved into sync, a link to a moment in a video, chapters checked by YouTube’s rules, and a file size known in advance.">
+  </picture>
+</p>
+
+## Privacy
+
+There are no accounts and no advertising cookies. All the terms are in the [privacy policy](https://berivid.com/privacy).
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/privacy-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/privacy-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/privacy.svg">
+    <img src="assets/privacy.svg" width="100%" alt="The server forgets: a file is deleted 3 minutes after you have it, or 10 minutes after it’s ready. Your browser remembers: the list of downloads is kept only there, and you can clear it any time.">
+  </picture>
+</p>
+
+## How it is built
+
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/stack-mobile.svg">
+    <source media="(max-width: 767px)" srcset="assets/stack-mobile.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/stack.svg">
+    <img src="assets/stack.svg" width="100%" alt="The browser sends a link to the site, the site checks it and passes it to the worker. The worker joins picture and sound into one MP4, and the file goes straight to the browser. 1,829 unit tests, 1,266 browser tests, 132 pages in two languages, 100 in every mobile Lighthouse category.">
+  </picture>
+</p>
+
+| Part | Built with |
+|---|---|
+| **Site** | Next.js 16.5, React 19, TypeScript, Tailwind CSS 4 |
+| **Worker** | Node.js, Fastify 5, yt-dlp, FFmpeg, Redis |
+| **Server** | Docker Compose, Caddy |
+| **Checks** | Vitest, Playwright, Lighthouse CI, GitHub Actions |
+
+A new version goes live only after every check passes. If it doesn’t start, the server puts the previous one back.
+
+<sub>Counted on 25 December 2026. Browser tests are counted separately for Chromium, WebKit and iPhone. Lighthouse 13.6 ran on a local production build.</sub>
+
+## Contact
+
+<p align="center">
+  <a href="https://t.me/fahrad_l">
+    <picture>
+      <source media="(max-width: 767px) and (prefers-reduced-motion: reduce)" srcset="assets/still/cta-mobile.svg">
+      <source media="(max-width: 767px)" srcset="assets/cta-mobile.svg">
+      <source media="(prefers-reduced-motion: reduce)" srcset="assets/still/cta.svg">
+      <img src="assets/cta.svg" width="100%" alt="Need a site or a service? From a fast page to a web service with a backend and tests. Write on Telegram: @fahrad_l.">
+    </picture>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://t.me/fahrad_l"><img src="assets/btn-telegram.svg" height="40" alt="Telegram: @fahrad_l"></a>
+  <a href="mailto:levonyanfahrad@gmail.com?subject=Berivid"><img src="assets/btn-email.svg" height="40" alt="Email: levonyanfahrad@gmail.com"></a>
+  <a href="https://www.linkedin.com/in/levonyanfahrad"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn"></a>
+  <a href="https://github.com/Fahrad20/Berivid/issues/new?template=order.yml"><img src="assets/btn-order.svg" height="40" alt="Fill in a request on GitHub"></a>
+</p>
+
+<p align="center"><sub>A request on GitHub is public. For anything private, use Telegram or email.</sub></p>
 
 <details>
-<summary><b>Technology and tests</b></summary>
+<summary>Source code and rights</summary>
 
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/media.svg#poster"><img src="assets/media.svg" width="100%" alt="FFmpeg combines separate video and audio tracks into one MP4 file."></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/stack.svg#poster"><img src="assets/stack.svg" width="100%" alt="Next.js and TypeScript frontend, Node.js worker with Fastify and Redis, media processing with yt-dlp and FFmpeg. GitHub Actions runs tests and deploys."></picture>
-</p>
-
-<p align="center">
-  <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/quality.svg#poster"><img src="assets/quality.svg" width="100%" alt="2 December 2026. Mobile Lighthouse scores of 99, 100, 100 and 100. 916 unit tests and 297 end-to-end tests."></picture>
-</p>
+Berivid is closed source. Reusing the texts or images requires written permission. Berivid is independent of the listed platforms. Their names and logos belong to their owners. Only download content you have the right to use, and follow each platform’s rules.
 
 </details>
-
-<p align="center">
-  <a href="https://t.me/fahrad_l"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/cta.svg#poster"><img src="assets/cta.svg" width="100%" alt="Have a project in mind? Message @fahrad_l on Telegram."></picture></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/Fahrad20/Berivid/issues/new?template=order.yml"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-order.svg#poster"><img src="assets/btn-order.svg" height="42" alt="Send a public project request on GitHub"></picture></a>
-  <a href="https://t.me/fahrad_l"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-telegram.svg#poster"><img src="assets/btn-telegram.svg" height="42" alt="Telegram @fahrad_l"></picture></a>
-  <a href="mailto:levonyanfahrad@gmail.com?subject=Berivid"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-email.svg#poster"><img src="assets/btn-email.svg" height="42" alt="Email levonyanfahrad@gmail.com"></picture></a>
-  <a href="https://www.linkedin.com/in/levonyanfahrad"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/btn-linkedin.svg#poster"><img src="assets/btn-linkedin.svg" height="42" alt="LinkedIn"></picture></a>
-</p>
 
 <p align="center">
   <a href="https://berivid.com/contact">Support</a> · <a href="https://berivid.com/privacy">Privacy</a> · <a href="LICENSE">License</a>
 </p>
-
-<details>
-<summary>Source code and usage rights</summary>
-
-Berivid is closed source. Reusing the text or images requires written permission. Berivid is independent of the listed platforms. Names and logos belong to their owners. Only download content you have the right to use and follow each platform’s rules.
-
-</details>
